@@ -1,20 +1,48 @@
-# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 
-# Environment
-.env
 .venv/
 venv/
+ENV/
+env/
+env.bak/
+*.env
 
+.pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
 
-# VSCode / IDE
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
 
-# Byte-compiled / cache
-*.egg-info/
-dist/
-build/
+.DS_Store
+Thumbs.db
+
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+*.log
+tmp/
+*.tmp
+
+data/
+datasets/
+models/
+*.h5
+*.pt
+*.ckpt
+*.ckp
+*.pth
+
+.env
+.env.*
+
+*.swp
